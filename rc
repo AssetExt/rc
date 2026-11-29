@@ -1,12 +1,12 @@
-//version-9ac8595712b447a7
+//version-2c6fd5e09aaf4cfa
 
 namespace Raycast {
-         inline constexpr uintptr_t RaycastBoundDesc        = 0x86E0D50;
-         inline constexpr uintptr_t RaycastBoundFn          = 0x90;
+         inline constexpr uintptr_t RaycastBoundDesc        = 0x858FBE0;
+         inline constexpr uintptr_t RaycastBoundFn          = 0xB0;
 }
 
 namespace FastClusterEntity {
-         inline constexpr uintptr_t VTableRva               = 0x7067468;
+         inline constexpr uintptr_t VTableRva               = 0x70B42E0;
          inline constexpr uintptr_t ContextPtr              = 0x8;
          inline constexpr uintptr_t RenderQueueId           = 0x10;
          inline constexpr uintptr_t AlphaByte               = 0x14;
